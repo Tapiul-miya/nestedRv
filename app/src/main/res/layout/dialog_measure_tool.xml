@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="match_parent"
+     android:background="#FFFFFF"
+     android:padding="20dp"
+     android:orientation="vertical">
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:gravity="center"
+         android:textSize="35sp"
+         android:fontFamily="monospace"
+         android:textColor="#E91E63"
+         android:id="@+id/tvTimerDisplay"
+         android:text="00:00:000"
+         android:textStyle="bold" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="wrap_content"
+         android:layout_marginBottom="15dp"
+         android:textSize="12sp"
+         android:textColor="#757575"
+         android:text="Tip: Long Press button to Save/Stop"
+         android:layout_gravity="center" />
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:gravity="center_vertical"
+         android:orientation="horizontal">
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:hint="L (Min.Sec)"
+             android:layout_weight="1"
+             android:inputType="numberDecimal"
+             android:id="@+id/etLTime"
+             android:text="0.0" />
+
+        <Button
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:backgroundTint="#2196F3"
+             android:id="@+id/btnLength"
+             android:text="START L" />
+
+    </LinearLayout>
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:gravity="center_vertical"
+         android:orientation="horizontal"
+         android:layout_marginTop="10dp">
+
+        <EditText
+             android:layout_height="wrap_content"
+             android:layout_width="0dp"
+             android:hint="W (Min.Sec)"
+             android:layout_weight="1"
+             android:inputType="numberDecimal"
+             android:id="@+id/etWTime"
+             android:text="0.0" />
+
+        <Button
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:backgroundTint="#2196F3"
+             android:id="@+id/btnWidth"
+             android:text="START W" />
+
+    </LinearLayout>
+
+    <EditText
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:hint="Speed (KPH)"
+         android:layout_marginTop="15dp"
+         android:inputType="numberDecimal"
+         android:id="@+id/etSpeed"
+         android:text="5.33" />
+
+    <Button
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:backgroundTint="#4CAF50"
+         android:textColor="#FFFFFF"
+         android:layout_marginTop="20dp"
+         android:id="@+id/btnCalculate"
+         android:text="CALCULATE AREA" />
+
+    <TextView
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:gravity="center"
+         android:textSize="20sp"
+         android:textColor="#000000"
+         android:layout_marginTop="15dp"
+         android:id="@+id/tvFinalResult"
+         android:text="Result: 0 Sq. Ft."
+         android:textStyle="bold" />
+
+</LinearLayout>

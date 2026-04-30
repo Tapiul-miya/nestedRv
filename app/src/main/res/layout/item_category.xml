@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+     xmlns:android="http://schemas.android.com/apk/res/android"
+     xmlns:app="http://schemas.android.com/apk/res-auto"
+     android:layout_height="wrap_content"
+     android:layout_width="wrap_content"
+     android:minHeight="200dp"
+     android:layout_margin="2dp"
+     app:cardElevation="4dp"
+     app:cardCornerRadius="10dp"
+     android:minWidth="250dp">
+
+    <LinearLayout
+         android:layout_height="wrap_content"
+         android:layout_width="match_parent"
+         android:padding="8dp"
+         android:orientation="vertical">
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="match_parent"
+             android:gravity="center_vertical"
+             android:orientation="horizontal">
+
+            <TextView
+                 android:layout_height="wrap_content"
+                 android:layout_width="wrap_content"
+                 android:textSize="17sp"
+                 android:textColor="#000"
+                 android:id="@+id/categoryName"
+                 android:text="Land Hisab"
+                 android:textStyle="bold" />
+
+            <ImageView
+                 android:layout_height="24dp"
+                 android:layout_width="24dp"
+                 android:src="@android:drawable/ic_input_add"
+                 android:contentDescription="Add"
+                 android:tint="@android:color/holo_green_dark"
+                 android:id="@+id/btnAddWork" />
+
+        </LinearLayout>
+
+        <TextView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:textSize="15sp"
+             
+             android:textColor="@android:color/holo_blue_dark"
+             android:id="@+id/categoryTotal"
+             android:text="₹ 0"
+             android:textStyle="bold" />
+
+        <LinearLayout
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:background="#EEEEEE"
+             android:orientation="horizontal"
+             android:id="@+id/headerContainerr">
+
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+             android:layout_height="wrap_content"
+             android:layout_width="wrap_content"
+             android:layout_marginTop="4dp"
+             android:id="@+id/rvGroupedWork" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
